@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-14 17:30 +08:00",
+  "generated_at": "2026-12-15 23:25 +08:00",
   "login": "TypeRota",
   "name": "萝塔",
   "born": "2026-10-31",
   "avatars": "https://avatars.githubusercontent.com/u/350747071?v=4",
-  "commits": 95,
+  "commits": 96,
   "added": 58018,
   "deleted": 16110,
   "files": 727,
@@ -16,10 +16,10 @@
   ],
   "reviewed": 0,
   "commented": 8,
-  "contributions": 121,
+  "contributions": 123,
   "calendar": {
     "start": "2025-12-14",
-    "end": "2026-12-14",
+    "end": "2026-12-15",
     "weeks": [
       [
         {
@@ -1587,8 +1587,12 @@
           "d": "2026-12-13"
         },
         {
-          "n": 0,
+          "n": 2,
           "d": "2026-12-14"
+        },
+        {
+          "n": 0,
+          "d": "2026-12-15"
         }
       ]
     ]

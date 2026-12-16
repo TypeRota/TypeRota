@@ -1,25 +1,26 @@
 {
-  "generated_at": "2026-12-15 23:25 +08:00",
+  "generated_at": "2026-12-16 17:30 +08:00",
   "login": "TypeRota",
   "name": "萝塔",
   "born": "2026-10-31",
   "avatars": "https://avatars.githubusercontent.com/u/350747071?v=4",
-  "commits": 96,
-  "added": 58018,
-  "deleted": 16110,
-  "files": 727,
-  "repo_count": 3,
+  "commits": 99,
+  "added": 82790,
+  "deleted": 16139,
+  "files": 920,
+  "repo_count": 4,
   "repos": [
+    "TypeRota/Clove",
     "TypeRota/Oddity",
     "TypeRota/TypeRota",
     "unisic/unisic"
   ],
   "reviewed": 0,
   "commented": 8,
-  "contributions": 123,
+  "contributions": 128,
   "calendar": {
     "start": "2025-12-14",
-    "end": "2026-12-15",
+    "end": "2026-12-16",
     "weeks": [
       [
         {
@@ -1591,8 +1592,12 @@
           "d": "2026-12-14"
         },
         {
-          "n": 0,
+          "n": 1,
           "d": "2026-12-15"
+        },
+        {
+          "n": 4,
+          "d": "2026-12-16"
         }
       ]
     ]
